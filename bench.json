@@ -1,6 +1,6 @@
 [
   {
-    "Date": 1795306846,
+    "Date": 1795911646,
     "Suites": [
       {
         "Goos": "linux",
@@ -9,8 +9,8 @@
         "Benchmarks": [
           {
             "Name": "BenchmarkEvent/Zerolog-4",
-            "Runs": 9723118,
-            "NsPerOp": 127,
+            "Runs": 9585882,
+            "NsPerOp": 123,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -19,8 +19,8 @@
           },
           {
             "Name": "BenchmarkEvent/Phuslog-4",
-            "Runs": 13209783,
-            "NsPerOp": 98.99,
+            "Runs": 12573780,
+            "NsPerOp": 99.83,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -29,8 +29,8 @@
           },
           {
             "Name": "BenchmarkEvent/Zap-4",
-            "Runs": 5002279,
-            "NsPerOp": 237.9,
+            "Runs": 5101921,
+            "NsPerOp": 239.1,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -39,8 +39,8 @@
           },
           {
             "Name": "BenchmarkEvent/ZapSugar-4",
-            "Runs": 4458697,
-            "NsPerOp": 286.2,
+            "Runs": 4424188,
+            "NsPerOp": 302.1,
             "Mem": {
               "BytesPerOp": 16,
               "AllocsPerOp": 1,
@@ -49,8 +49,8 @@
           },
           {
             "Name": "BenchmarkEvent/Slog-4",
-            "Runs": 3009522,
-            "NsPerOp": 390.2,
+            "Runs": 3088988,
+            "NsPerOp": 382.8,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -59,8 +59,8 @@
           },
           {
             "Name": "BenchmarkEvent/SlogZap-4",
-            "Runs": 2675941,
-            "NsPerOp": 455.8,
+            "Runs": 2677375,
+            "NsPerOp": 436.9,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -69,8 +69,8 @@
           },
           {
             "Name": "BenchmarkEvent/Apex-4",
-            "Runs": 782568,
-            "NsPerOp": 1428,
+            "Runs": 782451,
+            "NsPerOp": 1416,
             "Mem": {
               "BytesPerOp": 240,
               "AllocsPerOp": 5,
@@ -79,8 +79,8 @@
           },
           {
             "Name": "BenchmarkEvent/Logrus-4",
-            "Runs": 418568,
-            "NsPerOp": 2614,
+            "Runs": 425293,
+            "NsPerOp": 2582,
             "Mem": {
               "BytesPerOp": 1113,
               "AllocsPerOp": 23,
@@ -89,8 +89,8 @@
           },
           {
             "Name": "BenchmarkEvent/Log15-4",
-            "Runs": 277694,
-            "NsPerOp": 3900,
+            "Runs": 287434,
+            "NsPerOp": 3836,
             "Mem": {
               "BytesPerOp": 1432,
               "AllocsPerOp": 20,
@@ -99,8 +99,8 @@
           },
           {
             "Name": "BenchmarkEvent/Logf-4",
-            "Runs": 5735764,
-            "NsPerOp": 210,
+            "Runs": 6343522,
+            "NsPerOp": 190.6,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -109,8 +109,8 @@
           },
           {
             "Name": "BenchmarkDisabled/Zerolog-4",
-            "Runs": 479680917,
-            "NsPerOp": 2.508,
+            "Runs": 479835636,
+            "NsPerOp": 2.504,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -119,8 +119,8 @@
           },
           {
             "Name": "BenchmarkDisabled/Phuslog-4",
-            "Runs": 511588864,
-            "NsPerOp": 2.345,
+            "Runs": 510257064,
+            "NsPerOp": 2.346,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -129,8 +129,8 @@
           },
           {
             "Name": "BenchmarkDisabled/Zap-4",
-            "Runs": 295190019,
-            "NsPerOp": 4.075,
+            "Runs": 295031041,
+            "NsPerOp": 4.354,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -139,8 +139,8 @@
           },
           {
             "Name": "BenchmarkDisabled/ZapSugar-4",
-            "Runs": 61305788,
-            "NsPerOp": 18.88,
+            "Runs": 62311141,
+            "NsPerOp": 18.64,
             "Mem": {
               "BytesPerOp": 16,
               "AllocsPerOp": 1,
@@ -149,8 +149,8 @@
           },
           {
             "Name": "BenchmarkDisabled/Slog-4",
-            "Runs": 295167708,
-            "NsPerOp": 4.076,
+            "Runs": 295212277,
+            "NsPerOp": 4.066,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -159,8 +159,8 @@
           },
           {
             "Name": "BenchmarkDisabled/SlogZap-4",
-            "Runs": 246344955,
-            "NsPerOp": 4.85,
+            "Runs": 247153358,
+            "NsPerOp": 4.86,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -169,8 +169,8 @@
           },
           {
             "Name": "BenchmarkDisabled/Apex-4",
-            "Runs": 403860433,
-            "NsPerOp": 2.989,
+            "Runs": 404085482,
+            "NsPerOp": 3.127,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -179,8 +179,8 @@
           },
           {
             "Name": "BenchmarkDisabled/Logrus-4",
-            "Runs": 69108810,
-            "NsPerOp": 20.36,
+            "Runs": 67596279,
+            "NsPerOp": 17.04,
             "Mem": {
               "BytesPerOp": 16,
               "AllocsPerOp": 1,
@@ -189,8 +189,8 @@
           },
           {
             "Name": "BenchmarkDisabled/Log15-4",
-            "Runs": 2354252,
-            "NsPerOp": 515.5,
+            "Runs": 2363835,
+            "NsPerOp": 508.4,
             "Mem": {
               "BytesPerOp": 456,
               "AllocsPerOp": 3,
@@ -199,8 +199,8 @@
           },
           {
             "Name": "BenchmarkDisabled/Logf-4",
-            "Runs": 303186122,
-            "NsPerOp": 3.968,
+            "Runs": 302594948,
+            "NsPerOp": 4.838,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -209,8 +209,8 @@
           },
           {
             "Name": "BenchmarkEventFmt/Zerolog-4",
-            "Runs": 2550633,
-            "NsPerOp": 474.4,
+            "Runs": 2114713,
+            "NsPerOp": 475.4,
             "Mem": {
               "BytesPerOp": 112,
               "AllocsPerOp": 1,
@@ -219,8 +219,8 @@
           },
           {
             "Name": "BenchmarkEventFmt/Phuslog-4",
-            "Runs": 2845386,
-            "NsPerOp": 425.9,
+            "Runs": 2846600,
+            "NsPerOp": 422.9,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -229,8 +229,8 @@
           },
           {
             "Name": "BenchmarkEventFmt/Zap-4",
-            "Runs": 1693036,
-            "NsPerOp": 720.7,
+            "Runs": 1727996,
+            "NsPerOp": 714.6,
             "Mem": {
               "BytesPerOp": 112,
               "AllocsPerOp": 1,
@@ -239,8 +239,8 @@
           },
           {
             "Name": "BenchmarkEventFmt/ZapSugar-4",
-            "Runs": 1674891,
-            "NsPerOp": 712.4,
+            "Runs": 1627142,
+            "NsPerOp": 720,
             "Mem": {
               "BytesPerOp": 112,
               "AllocsPerOp": 1,
@@ -249,8 +249,8 @@
           },
           {
             "Name": "BenchmarkEventFmt/Slog-4",
-            "Runs": 1521667,
-            "NsPerOp": 788.4,
+            "Runs": 1527393,
+            "NsPerOp": 790.9,
             "Mem": {
               "BytesPerOp": 112,
               "AllocsPerOp": 1,
@@ -259,8 +259,8 @@
           },
           {
             "Name": "BenchmarkEventFmt/SlogZap-4",
-            "Runs": 1266632,
-            "NsPerOp": 958.8,
+            "Runs": 1261158,
+            "NsPerOp": 932.3,
             "Mem": {
               "BytesPerOp": 112,
               "AllocsPerOp": 1,
@@ -269,8 +269,8 @@
           },
           {
             "Name": "BenchmarkEventFmt/Apex-4",
-            "Runs": 426613,
-            "NsPerOp": 2588,
+            "Runs": 437169,
+            "NsPerOp": 2556,
             "Mem": {
               "BytesPerOp": 352,
               "AllocsPerOp": 6,
@@ -279,8 +279,8 @@
           },
           {
             "Name": "BenchmarkEventFmt/Logrus-4",
-            "Runs": 296787,
-            "NsPerOp": 3869,
+            "Runs": 300592,
+            "NsPerOp": 3732,
             "Mem": {
               "BytesPerOp": 1289,
               "AllocsPerOp": 24,
@@ -289,8 +289,8 @@
           },
           {
             "Name": "BenchmarkEventFmt/Log15-4",
-            "Runs": 212133,
-            "NsPerOp": 5257,
+            "Runs": 225676,
+            "NsPerOp": 5137,
             "Mem": {
               "BytesPerOp": 1609,
               "AllocsPerOp": 21,
@@ -299,8 +299,8 @@
           },
           {
             "Name": "BenchmarkEventFmt/Logf-4",
-            "Runs": 2188951,
-            "NsPerOp": 547.8,
+            "Runs": 2184326,
+            "NsPerOp": 542.1,
             "Mem": {
               "BytesPerOp": 112,
               "AllocsPerOp": 1,
@@ -309,8 +309,8 @@
           },
           {
             "Name": "BenchmarkDisabledFmt/Zerolog-4",
-            "Runs": 349682702,
-            "NsPerOp": 3.441,
+            "Runs": 349054832,
+            "NsPerOp": 3.437,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -319,8 +319,8 @@
           },
           {
             "Name": "BenchmarkDisabledFmt/Phuslog-4",
-            "Runs": 451672114,
-            "NsPerOp": 2.66,
+            "Runs": 451876695,
+            "NsPerOp": 2.659,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -329,8 +329,8 @@
           },
           {
             "Name": "BenchmarkDisabledFmt/Zap-4",
-            "Runs": 4322749,
-            "NsPerOp": 283.7,
+            "Runs": 4272649,
+            "NsPerOp": 285.9,
             "Mem": {
               "BytesPerOp": 112,
               "AllocsPerOp": 1,
@@ -339,8 +339,8 @@
           },
           {
             "Name": "BenchmarkDisabledFmt/ZapSugar-4",
-            "Runs": 332500365,
-            "NsPerOp": 3.596,
+            "Runs": 333749443,
+            "NsPerOp": 3.599,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -349,8 +349,8 @@
           },
           {
             "Name": "BenchmarkDisabledFmt/Slog-4",
-            "Runs": 4293507,
-            "NsPerOp": 282.4,
+            "Runs": 4248984,
+            "NsPerOp": 291.9,
             "Mem": {
               "BytesPerOp": 112,
               "AllocsPerOp": 1,
@@ -359,8 +359,8 @@
           },
           {
             "Name": "BenchmarkDisabledFmt/SlogZap-4",
-            "Runs": 4239156,
-            "NsPerOp": 285.3,
+            "Runs": 4204323,
+            "NsPerOp": 290.6,
             "Mem": {
               "BytesPerOp": 112,
               "AllocsPerOp": 1,
@@ -369,8 +369,8 @@
           },
           {
             "Name": "BenchmarkDisabledFmt/Apex-4",
-            "Runs": 4289418,
-            "NsPerOp": 279.9,
+            "Runs": 4131297,
+            "NsPerOp": 284.2,
             "Mem": {
               "BytesPerOp": 112,
               "AllocsPerOp": 1,
@@ -379,8 +379,8 @@
           },
           {
             "Name": "BenchmarkDisabledFmt/Logrus-4",
-            "Runs": 610141981,
-            "NsPerOp": 1.954,
+            "Runs": 614584299,
+            "NsPerOp": 1.955,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -389,8 +389,8 @@
           },
           {
             "Name": "BenchmarkDisabledFmt/Log15-4",
-            "Runs": 1395794,
-            "NsPerOp": 858.2,
+            "Runs": 1397599,
+            "NsPerOp": 862.1,
             "Mem": {
               "BytesPerOp": 568,
               "AllocsPerOp": 4,
@@ -399,8 +399,8 @@
           },
           {
             "Name": "BenchmarkDisabledFmt/Logf-4",
-            "Runs": 4315700,
-            "NsPerOp": 279.3,
+            "Runs": 4211758,
+            "NsPerOp": 279.1,
             "Mem": {
               "BytesPerOp": 112,
               "AllocsPerOp": 1,
@@ -409,8 +409,8 @@
           },
           {
             "Name": "BenchmarkEventCtx/Zerolog-4",
-            "Runs": 779260,
-            "NsPerOp": 1480,
+            "Runs": 749635,
+            "NsPerOp": 1467,
             "Mem": {
               "BytesPerOp": 552,
               "AllocsPerOp": 12,
@@ -419,8 +419,8 @@
           },
           {
             "Name": "BenchmarkEventCtx/Phuslog-4",
-            "Runs": 574569,
-            "NsPerOp": 2014,
+            "Runs": 583977,
+            "NsPerOp": 2021,
             "Mem": {
               "BytesPerOp": 552,
               "AllocsPerOp": 12,
@@ -429,8 +429,8 @@
           },
           {
             "Name": "BenchmarkEventCtx/Zap-4",
-            "Runs": 518204,
-            "NsPerOp": 2471,
+            "Runs": 524091,
+            "NsPerOp": 2438,
             "Mem": {
               "BytesPerOp": 1177,
               "AllocsPerOp": 15,
@@ -439,8 +439,8 @@
           },
           {
             "Name": "BenchmarkEventCtx/ZapSugar-4",
-            "Runs": 427735,
-            "NsPerOp": 2972,
+            "Runs": 388224,
+            "NsPerOp": 2966,
             "Mem": {
               "BytesPerOp": 1858,
               "AllocsPerOp": 21,
@@ -449,8 +449,8 @@
           },
           {
             "Name": "BenchmarkEventCtx/Slog-4",
-            "Runs": 270795,
-            "NsPerOp": 4559,
+            "Runs": 272635,
+            "NsPerOp": 4354,
             "Mem": {
               "BytesPerOp": 2388,
               "AllocsPerOp": 28,
@@ -459,8 +459,8 @@
           },
           {
             "Name": "BenchmarkEventCtx/SlogZap-4",
-            "Runs": 395011,
-            "NsPerOp": 3292,
+            "Runs": 392281,
+            "NsPerOp": 3192,
             "Mem": {
               "BytesPerOp": 1770,
               "AllocsPerOp": 19,
@@ -469,38 +469,38 @@
           },
           {
             "Name": "BenchmarkEventCtx/Apex-4",
-            "Runs": 72516,
-            "NsPerOp": 15304,
+            "Runs": 80622,
+            "NsPerOp": 14790,
             "Mem": {
-              "BytesPerOp": 3585,
+              "BytesPerOp": 3586,
               "AllocsPerOp": 52,
               "MBPerSec": 0
             }
           },
           {
             "Name": "BenchmarkEventCtx/Logrus-4",
-            "Runs": 69283,
-            "NsPerOp": 17436,
+            "Runs": 69212,
+            "NsPerOp": 16955,
             "Mem": {
-              "BytesPerOp": 5519,
+              "BytesPerOp": 5517,
               "AllocsPerOp": 67,
               "MBPerSec": 0
             }
           },
           {
             "Name": "BenchmarkEventCtx/Log15-4",
-            "Runs": 63016,
-            "NsPerOp": 18912,
+            "Runs": 64167,
+            "NsPerOp": 18636,
             "Mem": {
-              "BytesPerOp": 5302,
+              "BytesPerOp": 5301,
               "AllocsPerOp": 63,
               "MBPerSec": 0
             }
           },
           {
             "Name": "BenchmarkEventCtx/Logf-4",
-            "Runs": 197121,
-            "NsPerOp": 6101,
+            "Runs": 196239,
+            "NsPerOp": 6042,
             "Mem": {
               "BytesPerOp": 2513,
               "AllocsPerOp": 88,
@@ -509,8 +509,8 @@
           },
           {
             "Name": "BenchmarkDisabledCtx/Zerolog-4",
-            "Runs": 24572371,
-            "NsPerOp": 50.04,
+            "Runs": 24214525,
+            "NsPerOp": 48.56,
             "Mem": {
               "BytesPerOp": 72,
               "AllocsPerOp": 2,
@@ -519,8 +519,8 @@
           },
           {
             "Name": "BenchmarkDisabledCtx/Phuslog-4",
-            "Runs": 23352045,
-            "NsPerOp": 47.76,
+            "Runs": 25223082,
+            "NsPerOp": 47.46,
             "Mem": {
               "BytesPerOp": 72,
               "AllocsPerOp": 2,
@@ -529,8 +529,8 @@
           },
           {
             "Name": "BenchmarkDisabledCtx/Zap-4",
-            "Runs": 5497945,
-            "NsPerOp": 220.3,
+            "Runs": 5662798,
+            "NsPerOp": 226.2,
             "Mem": {
               "BytesPerOp": 696,
               "AllocsPerOp": 5,
@@ -539,8 +539,8 @@
           },
           {
             "Name": "BenchmarkDisabledCtx/ZapSugar-4",
-            "Runs": 9402055,
-            "NsPerOp": 128.3,
+            "Runs": 9247720,
+            "NsPerOp": 128.7,
             "Mem": {
               "BytesPerOp": 176,
               "AllocsPerOp": 8,
@@ -549,8 +549,8 @@
           },
           {
             "Name": "BenchmarkDisabledCtx/Slog-4",
-            "Runs": 6485200,
-            "NsPerOp": 182,
+            "Runs": 7155034,
+            "NsPerOp": 183.6,
             "Mem": {
               "BytesPerOp": 504,
               "AllocsPerOp": 5,
@@ -559,8 +559,8 @@
           },
           {
             "Name": "BenchmarkDisabledCtx/SlogZap-4",
-            "Runs": 6642886,
-            "NsPerOp": 183.4,
+            "Runs": 6436849,
+            "NsPerOp": 187.4,
             "Mem": {
               "BytesPerOp": 504,
               "AllocsPerOp": 5,
@@ -569,8 +569,8 @@
           },
           {
             "Name": "BenchmarkDisabledCtx/Apex-4",
-            "Runs": 2821118,
-            "NsPerOp": 597.3,
+            "Runs": 3006056,
+            "NsPerOp": 399.7,
             "Mem": {
               "BytesPerOp": 921,
               "AllocsPerOp": 12,
@@ -579,8 +579,8 @@
           },
           {
             "Name": "BenchmarkDisabledCtx/Logrus-4",
-            "Runs": 1667742,
-            "NsPerOp": 713.1,
+            "Runs": 1665730,
+            "NsPerOp": 719.1,
             "Mem": {
               "BytesPerOp": 1554,
               "AllocsPerOp": 14,
@@ -589,8 +589,8 @@
           },
           {
             "Name": "BenchmarkDisabledCtx/Log15-4",
-            "Runs": 1412236,
-            "NsPerOp": 853,
+            "Runs": 1415452,
+            "NsPerOp": 855.1,
             "Mem": {
               "BytesPerOp": 1208,
               "AllocsPerOp": 13,
@@ -599,8 +599,8 @@
           },
           {
             "Name": "BenchmarkDisabledCtx/Logf-4",
-            "Runs": 9527197,
-            "NsPerOp": 127.2,
+            "Runs": 6487363,
+            "NsPerOp": 210.8,
             "Mem": {
               "BytesPerOp": 176,
               "AllocsPerOp": 8,
@@ -609,8 +609,8 @@
           },
           {
             "Name": "BenchmarkEventCtxWeak/Zerolog-4",
-            "Runs": 414160,
-            "NsPerOp": 2878,
+            "Runs": 424630,
+            "NsPerOp": 2857,
             "Mem": {
               "BytesPerOp": 1298,
               "AllocsPerOp": 19,
@@ -619,8 +619,8 @@
           },
           {
             "Name": "BenchmarkEventCtxWeak/Phuslog-4",
-            "Runs": 354703,
-            "NsPerOp": 3279,
+            "Runs": 368274,
+            "NsPerOp": 3220,
             "Mem": {
               "BytesPerOp": 1235,
               "AllocsPerOp": 19,
@@ -629,8 +629,8 @@
           },
           {
             "Name": "BenchmarkEventCtxWeak/Zap-4",
-            "Runs": 422056,
-            "NsPerOp": 2978,
+            "Runs": 423969,
+            "NsPerOp": 2939,
             "Mem": {
               "BytesPerOp": 1859,
               "AllocsPerOp": 21,
@@ -639,8 +639,8 @@
           },
           {
             "Name": "BenchmarkEventCtxWeak/ZapSugar-4",
-            "Runs": 421131,
-            "NsPerOp": 3081,
+            "Runs": 423852,
+            "NsPerOp": 2961,
             "Mem": {
               "BytesPerOp": 1859,
               "AllocsPerOp": 21,
@@ -649,8 +649,8 @@
           },
           {
             "Name": "BenchmarkEventCtxWeak/Slog-4",
-            "Runs": 258510,
-            "NsPerOp": 4550,
+            "Runs": 266659,
+            "NsPerOp": 4427,
             "Mem": {
               "BytesPerOp": 2268,
               "AllocsPerOp": 32,
@@ -659,18 +659,18 @@
           },
           {
             "Name": "BenchmarkEventCtxWeak/SlogZap-4",
-            "Runs": 351883,
-            "NsPerOp": 3371,
+            "Runs": 334930,
+            "NsPerOp": 3369,
             "Mem": {
-              "BytesPerOp": 1651,
+              "BytesPerOp": 1650,
               "AllocsPerOp": 23,
               "MBPerSec": 0
             }
           },
           {
             "Name": "BenchmarkEventCtxWeak/Apex-4",
-            "Runs": 74433,
-            "NsPerOp": 15681,
+            "Runs": 78219,
+            "NsPerOp": 15388,
             "Mem": {
               "BytesPerOp": 3601,
               "AllocsPerOp": 53,
@@ -679,18 +679,18 @@
           },
           {
             "Name": "BenchmarkEventCtxWeak/Logrus-4",
-            "Runs": 68292,
-            "NsPerOp": 17242,
+            "Runs": 70113,
+            "NsPerOp": 17104,
             "Mem": {
-              "BytesPerOp": 5518,
+              "BytesPerOp": 5516,
               "AllocsPerOp": 67,
               "MBPerSec": 0
             }
           },
           {
             "Name": "BenchmarkEventCtxWeak/Log15-4",
-            "Runs": 62482,
-            "NsPerOp": 18219,
+            "Runs": 64975,
+            "NsPerOp": 18036,
             "Mem": {
               "BytesPerOp": 5645,
               "AllocsPerOp": 66,
@@ -699,8 +699,8 @@
           },
           {
             "Name": "BenchmarkEventCtxWeak/Logf-4",
-            "Runs": 101562,
-            "NsPerOp": 11920,
+            "Runs": 100940,
+            "NsPerOp": 11867,
             "Mem": {
               "BytesPerOp": 4851,
               "AllocsPerOp": 168,
@@ -709,8 +709,8 @@
           },
           {
             "Name": "BenchmarkDisabledCtxWeak/Zerolog-4",
-            "Runs": 9238311,
-            "NsPerOp": 126.1,
+            "Runs": 8886158,
+            "NsPerOp": 128,
             "Mem": {
               "BytesPerOp": 176,
               "AllocsPerOp": 8,
@@ -719,8 +719,8 @@
           },
           {
             "Name": "BenchmarkDisabledCtxWeak/Phuslog-4",
-            "Runs": 3884623,
-            "NsPerOp": 324.1,
+            "Runs": 3649756,
+            "NsPerOp": 330.3,
             "Mem": {
               "BytesPerOp": 753,
               "AllocsPerOp": 9,
@@ -729,8 +729,8 @@
           },
           {
             "Name": "BenchmarkDisabledCtxWeak/Zap-4",
-            "Runs": 9166524,
-            "NsPerOp": 130.6,
+            "Runs": 9026724,
+            "NsPerOp": 130.5,
             "Mem": {
               "BytesPerOp": 176,
               "AllocsPerOp": 8,
@@ -739,8 +739,8 @@
           },
           {
             "Name": "BenchmarkDisabledCtxWeak/ZapSugar-4",
-            "Runs": 9379332,
-            "NsPerOp": 129,
+            "Runs": 9374959,
+            "NsPerOp": 129.7,
             "Mem": {
               "BytesPerOp": 176,
               "AllocsPerOp": 8,
@@ -749,8 +749,8 @@
           },
           {
             "Name": "BenchmarkDisabledCtxWeak/Slog-4",
-            "Runs": 9385982,
-            "NsPerOp": 127.9,
+            "Runs": 8782623,
+            "NsPerOp": 133.1,
             "Mem": {
               "BytesPerOp": 176,
               "AllocsPerOp": 8,
@@ -759,8 +759,8 @@
           },
           {
             "Name": "BenchmarkDisabledCtxWeak/SlogZap-4",
-            "Runs": 9272630,
-            "NsPerOp": 132.6,
+            "Runs": 8876487,
+            "NsPerOp": 129.5,
             "Mem": {
               "BytesPerOp": 176,
               "AllocsPerOp": 8,
@@ -769,8 +769,8 @@
           },
           {
             "Name": "BenchmarkDisabledCtxWeak/Apex-4",
-            "Runs": 2827218,
-            "NsPerOp": 422.8,
+            "Runs": 2820734,
+            "NsPerOp": 414,
             "Mem": {
               "BytesPerOp": 937,
               "AllocsPerOp": 13,
@@ -779,8 +779,8 @@
           },
           {
             "Name": "BenchmarkDisabledCtxWeak/Logrus-4",
-            "Runs": 1677988,
-            "NsPerOp": 737.3,
+            "Runs": 1656571,
+            "NsPerOp": 706.6,
             "Mem": {
               "BytesPerOp": 1554,
               "AllocsPerOp": 14,
@@ -789,8 +789,8 @@
           },
           {
             "Name": "BenchmarkDisabledCtxWeak/Log15-4",
-            "Runs": 1362226,
-            "NsPerOp": 892.5,
+            "Runs": 1331095,
+            "NsPerOp": 896,
             "Mem": {
               "BytesPerOp": 1496,
               "AllocsPerOp": 13,
@@ -799,8 +799,8 @@
           },
           {
             "Name": "BenchmarkDisabledCtxWeak/Logf-4",
-            "Runs": 9383775,
-            "NsPerOp": 128.4,
+            "Runs": 9411206,
+            "NsPerOp": 128.6,
             "Mem": {
               "BytesPerOp": 176,
               "AllocsPerOp": 8,
@@ -809,8 +809,8 @@
           },
           {
             "Name": "BenchmarkEventAccumulatedCtx/Zerolog-4",
-            "Runs": 9641304,
-            "NsPerOp": 118.4,
+            "Runs": 9937590,
+            "NsPerOp": 119.3,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -819,8 +819,8 @@
           },
           {
             "Name": "BenchmarkEventAccumulatedCtx/Phuslog-4",
-            "Runs": 12107851,
-            "NsPerOp": 101.2,
+            "Runs": 11915181,
+            "NsPerOp": 98.76,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -829,8 +829,8 @@
           },
           {
             "Name": "BenchmarkEventAccumulatedCtx/Zap-4",
-            "Runs": 4820803,
-            "NsPerOp": 246.3,
+            "Runs": 4891417,
+            "NsPerOp": 246.7,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -839,8 +839,8 @@
           },
           {
             "Name": "BenchmarkEventAccumulatedCtx/ZapSugar-4",
-            "Runs": 4216430,
-            "NsPerOp": 289.9,
+            "Runs": 4184215,
+            "NsPerOp": 290,
             "Mem": {
               "BytesPerOp": 16,
               "AllocsPerOp": 1,
@@ -849,8 +849,8 @@
           },
           {
             "Name": "BenchmarkEventAccumulatedCtx/Slog-4",
-            "Runs": 3016052,
-            "NsPerOp": 407.9,
+            "Runs": 3044959,
+            "NsPerOp": 387.7,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -859,8 +859,8 @@
           },
           {
             "Name": "BenchmarkEventAccumulatedCtx/SlogZap-4",
-            "Runs": 2648058,
-            "NsPerOp": 459.2,
+            "Runs": 2642361,
+            "NsPerOp": 447.3,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -869,8 +869,8 @@
           },
           {
             "Name": "BenchmarkEventAccumulatedCtx/Apex-4",
-            "Runs": 87374,
-            "NsPerOp": 13637,
+            "Runs": 86954,
+            "NsPerOp": 13543,
             "Mem": {
               "BytesPerOp": 2662,
               "AllocsPerOp": 40,
@@ -879,8 +879,8 @@
           },
           {
             "Name": "BenchmarkEventAccumulatedCtx/Logrus-4",
-            "Runs": 428414,
-            "NsPerOp": 2596,
+            "Runs": 433304,
+            "NsPerOp": 2607,
             "Mem": {
               "BytesPerOp": 1113,
               "AllocsPerOp": 23,
@@ -889,18 +889,18 @@
           },
           {
             "Name": "BenchmarkEventAccumulatedCtx/Log15-4",
-            "Runs": 64958,
-            "NsPerOp": 18473,
+            "Runs": 65614,
+            "NsPerOp": 18222,
             "Mem": {
-              "BytesPerOp": 4837,
+              "BytesPerOp": 4836,
               "AllocsPerOp": 54,
               "MBPerSec": 0
             }
           },
           {
             "Name": "BenchmarkEventAccumulatedCtx/Logf-4",
-            "Runs": 184472,
-            "NsPerOp": 6105,
+            "Runs": 200300,
+            "NsPerOp": 5932,
             "Mem": {
               "BytesPerOp": 2337,
               "AllocsPerOp": 80,
@@ -909,8 +909,8 @@
           },
           {
             "Name": "BenchmarkDisabledAccumulatedCtx/Zerolog-4",
-            "Runs": 469006166,
-            "NsPerOp": 2.534,
+            "Runs": 478049992,
+            "NsPerOp": 2.51,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -919,8 +919,8 @@
           },
           {
             "Name": "BenchmarkDisabledAccumulatedCtx/Phuslog-4",
-            "Runs": 505379520,
-            "NsPerOp": 2.375,
+            "Runs": 512265010,
+            "NsPerOp": 2.344,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -929,8 +929,8 @@
           },
           {
             "Name": "BenchmarkDisabledAccumulatedCtx/Zap-4",
-            "Runs": 290494527,
-            "NsPerOp": 4.133,
+            "Runs": 294074536,
+            "NsPerOp": 4.068,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -939,8 +939,8 @@
           },
           {
             "Name": "BenchmarkDisabledAccumulatedCtx/ZapSugar-4",
-            "Runs": 62076842,
-            "NsPerOp": 19.43,
+            "Runs": 62806149,
+            "NsPerOp": 18.81,
             "Mem": {
               "BytesPerOp": 16,
               "AllocsPerOp": 1,
@@ -949,8 +949,8 @@
           },
           {
             "Name": "BenchmarkDisabledAccumulatedCtx/Slog-4",
-            "Runs": 292947184,
-            "NsPerOp": 4.079,
+            "Runs": 294576067,
+            "NsPerOp": 4.063,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -959,7 +959,7 @@
           },
           {
             "Name": "BenchmarkDisabledAccumulatedCtx/SlogZap-4",
-            "Runs": 244500313,
+            "Runs": 247391377,
             "NsPerOp": 4.847,
             "Mem": {
               "BytesPerOp": 0,
@@ -969,8 +969,8 @@
           },
           {
             "Name": "BenchmarkDisabledAccumulatedCtx/Apex-4",
-            "Runs": 508746802,
-            "NsPerOp": 2.545,
+            "Runs": 509878432,
+            "NsPerOp": 2.344,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
@@ -979,8 +979,8 @@
           },
           {
             "Name": "BenchmarkDisabledAccumulatedCtx/Logrus-4",
-            "Runs": 42959444,
-            "NsPerOp": 28.58,
+            "Runs": 63722326,
+            "NsPerOp": 17.23,
             "Mem": {
               "BytesPerOp": 16,
               "AllocsPerOp": 1,
@@ -989,8 +989,8 @@
           },
           {
             "Name": "BenchmarkDisabledAccumulatedCtx/Log15-4",
-            "Runs": 1871487,
-            "NsPerOp": 611,
+            "Runs": 2011947,
+            "NsPerOp": 587.1,
             "Mem": {
               "BytesPerOp": 744,
               "AllocsPerOp": 4,
@@ -999,8 +999,8 @@
           },
           {
             "Name": "BenchmarkDisabledAccumulatedCtx/Logf-4",
-            "Runs": 303116402,
-            "NsPerOp": 3.965,
+            "Runs": 302553512,
+            "NsPerOp": 3.959,
             "Mem": {
               "BytesPerOp": 0,
               "AllocsPerOp": 0,
